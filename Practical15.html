@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Webpage</title>
+    <!-- Viewport Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+        header {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 2vw;
+        }
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+        .container {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+        }
+        .box {
+            background-color: white;
+            width: 30%;
+            padding: 20px;
+            text-align: center;
+        }
+        /* Tablet Screen */
+        @media (max-width: 768px) {
+            .container {
+                flex-wrap: wrap;
+            }
+            .box {
+                width: 40%;
+                margin: 10px;
+            }
+        }
+        /* Mobile Screen */
+        @media (max-width: 480px) {
+            header {
+                background-color: green;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .box {
+                width: 80%;
+            }
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Welcome to Our University Website</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div class="container">
+        <div class="box">
+            <h2>Computer Science</h2>
+            <p>Learn programming and technology.</p>
+        </div>
+        <div class="box">
+            <h2>Business Studies</h2>
+            <p>Learn business and management.</p>
+        </div>
+        <div class="box">
+            <h2>Information Technology</h2>
+            <p>Learn modern IT skills.</p>
+        </div>
+    </div>
+</body>
+</html>

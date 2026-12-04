@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: black;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+        .container {
+            padding: 20px;
+            text-align: center;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .gallery img {
+            width: 300px;
+            max-width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .event {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+            .gallery img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>College Event 2026</h1>
+        <p>Welcome to Our Annual College Festival</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="container" id="home">
+        <h2>About Our Event</h2>
+        <p>
+            Our college organizes different cultural,
+            technical and sports events every year.
+        </p>
+        <div class="event" id="events">
+            <h2>Upcoming Events</h2>
+            <p>Music Competition</p>
+            <p>Dance Competition</p>
+            <p>Technical Quiz</p>
+        </div>
+        <h2 id="gallery">Event Gallery</h2>
+        <div class="gallery">
+            <img src="C:\Users\VANSHIKA\Downloads\culturalevent.jpg"
+            alt="College cultural event" loading="lazy">
+            <img src="C:\Users\VANSHIKA\Downloads\event2.jpg"
+            alt="College dance competition" loading="lazy">
+            <img src="C:\Users\VANSHIKA\Downloads\techevent.jpg"
+            alt="College technical event" loading="lazy">
+        </div>
+        <div class="event" id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: chitkarauniversity@gmail.com</p>
+        </div>
+    </div>
+    <footer>
+        <p>Copyright 2026 College Event</p>
+    </footer>
+</body>
+</html>

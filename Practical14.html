@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+        }
+        h1 {
+            text-align: center;
+            color: brown;
+        }
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .food {
+            width: 200px;
+            padding: 15px;
+            background-color: white;
+            border: 2px solid brown;
+            text-align: center;
+            flex: 1 1 200px;
+        }
+        .food img {
+            width: 150px;
+            height: 120px;
+        }
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Food Menu</h1>
+    <div class="container">
+        <div class="food">
+            <img src="C:\Users\VANSHIKA\Downloads\pizza.jpg" alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Price: Rs. 200</p>
+            <button>Order Now</button>
+        </div>
+        <div class="food">
+            <img src="C:\Users\VANSHIKA\Downloads\burger.jpg" alt="Burger">
+            <h2>Burger</h2>
+            <p>Price: Rs. 100</p>
+            <button>Order Now</button>
+        </div>
+        <div class="food">
+            <img src="C:\Users\VANSHIKA\Downloads\pasta.jpg"alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Price: Rs. 150</p>
+            <button>Order Now</button>
+        </div>
+        <div class="food">
+            <img src="C:\Users\VANSHIKA\Downloads\sandwich.jpg" alt="Sandwich">
+            <h2>Sandwich</h2>
+            <p>Price: Rs. 80</p>
+            <button>Order Now</button>
+        </div>
+    </div>
+</body>
+</html>
